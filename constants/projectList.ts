@@ -1,6 +1,6 @@
-import halloween from "@assets/image/projects/halloween.png";
-import NFT from "@assets/image/projects/NFT.png";
-import Kampangphet from "@assets/image/projects/wihan-sean.png";
+import halloween from "@assets/image/projects/halloween.webp";
+import macClipboard from "@assets/image/projects/mac-clipboard.webp";
+import wihanSian from "@assets/image/projects/wihan-sean.webp";
 import { StaticImageData } from "next/image";
 
 type IProjectList = {
@@ -13,26 +13,27 @@ type IProjectList = {
 
 export const projectList: IProjectList[] = [
   {
+    id: "wi-han-sian",
+    title: "Wi Han Sian Kamphangphet",
+    description:
+      "A guide to the sculptures at Wi Han Sian in Kamphaeng Phet, with Thai text-to-speech for exhibit descriptions.",
+    image: wihanSian,
+    url: "https://wi-han-sian-kamphaengphet.vercel.app/",
+  },
+  {
     id: "Halloween",
     title: "Halloween website",
-    description: "Halloween website is clone ui website for practices HTML/CSS",
+    description:
+      "A Halloween-themed landing page built to practice HTML and CSS.",
     image: halloween,
     url: "https://starlit-scone-55779c.netlify.app",
   },
   {
-    id: "wi-han-sian",
-    title: "Wi Han Sian Kamphangphet",
+    id: "mac-clipboard",
+    title: "MacClipboard",
     description:
-      "Wi Han Sian Kampangphet is website for show list of sculpture in wi han sian Kamphaengphet combine with feature text to speech to read sculpture information (Thai language)",
-    image: Kampangphet,
-    url: "https://wi-han-sian-kamphaengphet.vercel.app/",
-  },
-  {
-    id: "NFT Website",
-    title: "NFT website",
-    description:
-      "NFT website is clone ui website for practices HTML/CSS and NFT style",
-    image: NFT,
-    url: "https://jocular-puffpuff-27b244.netlify.app",
+      "A macOS menu bar app that saves copied text and images in a searchable history and lets you pin frequently used clips.",
+    image: macClipboard,
+    url: "https://mac-clipboard-site.vercel.app/",
   },
 ];

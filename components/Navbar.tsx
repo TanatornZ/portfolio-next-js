@@ -1,90 +1,31 @@
-"use client";
+import { HiCodeBracket } from "react-icons/hi2";
 
-import Link from "next/link";
-import React, { useState } from "react";
-import { FaXmark } from "react-icons/fa6";
-import { HiBars3 } from "react-icons/hi2";
+const sections = [
+  { label: "Home", href: "#home-section" },
+  { label: "About", href: "#about-section" },
+  { label: "Skills", href: "#skill-section" },
+  { label: "Projects", href: "#project-section" },
+  { label: "Contact", href: "#contact-section" },
+];
 
-function Navbar() {
-  const [isOpenNavbar, setIsOpenNavbar] = useState(false);
-
+export default function Navbar() {
   return (
-    <div>
-      <div className="h-16 md:px-16 px-4 shadow-md bg-slate-50 w-full fixed z-50 flex items-center font-montserrat">
-        <div className="max-w-6xl w-full flex mx-auto justify-between items-center">
-          <h1 className="font-semibold text-xl">TANATORN</h1>
-          <ul className="gap-4 lg:gap-8 font-medium hidden md:flex">
-            <li>
-              <Link href="#home-section" className="hover:underline">
-                About Me
-              </Link>
-            </li>
-            <li>
-              <Link href="#project-section" className="hover:underline">
-                Project
-              </Link>
-            </li>
-            <li>
-              <Link href="#skill-section" className="hover:underline">
-                Skill
-              </Link>
-            </li>
-            {/* <li>
-              <Link href="#contact-section" className="hover:underline">
-                Contact
-              </Link>
-            </li> */}
+    <header className="site-header">
+      <div className="site-header-inner page-shell">
+        <a className="wordmark" href="#home-section">
+          <HiCodeBracket aria-hidden="true" />
+          Tanatorn
+        </a>
+        <nav className="site-navigation" aria-label="Main navigation">
+          <ul>
+            {sections.map(({ label, href }) => (
+              <li key={href}>
+                <a href={href}>{label}</a>
+              </li>
+            ))}
           </ul>
-          <div
-            className=" md:hidden"
-            onClick={() => setIsOpenNavbar(!isOpenNavbar)}
-          >
-            {isOpenNavbar ? (
-              <FaXmark className="size-6" />
-            ) : (
-              <HiBars3 className="size-6 md:hidden" />
-            )}
-          </div>
-        </div>
+        </nav>
       </div>
-      <div
-        className={`z-40 fixed w-full bg-slate-50 shadow-sm translate-y-16 transition-all duration-300 font-montserrat ${
-          isOpenNavbar ? "top-0" : "-top-64"
-        }`}
-      >
-        <div className="gap-8 py-6 font-medium flex flex-col justify-center text-center w-full z-50">
-          <Link
-            href="#home-section"
-            className="hover:underline"
-            onClick={() => setIsOpenNavbar(false)}
-          >
-            About Me
-          </Link>
-          <Link
-            href="#project-section"
-            className="hover:underline"
-            onClick={() => setIsOpenNavbar(false)}
-          >
-            Project
-          </Link>
-          <Link
-            href="#skill-section"
-            className="hover:underline"
-            onClick={() => setIsOpenNavbar(false)}
-          >
-            Skill
-          </Link>
-          <Link
-            href="#contact-section"
-            className="hover:underline"
-            onClick={() => setIsOpenNavbar(false)}
-          >
-            Contact
-          </Link>
-        </div>
-      </div>
-    </div>
+    </header>
   );
 }
-
-export default Navbar;
