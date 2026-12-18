@@ -2,6 +2,8 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 ## Getting Started
 
+Use Node.js 26. With nvm, run `nvm install` from the project directory to select the version in `.nvmrc`.
+
 First, run the development server:
 
 ```bash
