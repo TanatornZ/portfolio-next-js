@@ -1,4 +1,4 @@
-import halloween from "@assets/image/projects/halloween.webp";
+import guitarNoteLab from "@assets/image/projects/guitar-note-lab.png";
 import macClipboard from "@assets/image/projects/mac-clipboard.webp";
 import wihanSian from "@assets/image/projects/wihan-sean.webp";
 import { StaticImageData } from "next/image";
@@ -21,12 +21,12 @@ export const projectList: IProjectList[] = [
     url: "https://wi-han-sian-kamphaengphet.vercel.app/",
   },
   {
-    id: "Halloween",
-    title: "Halloween website",
+    id: "guitar-note-lab",
+    title: "Guitar Note Lab",
     description:
-      "A Halloween-themed landing page built to practice HTML and CSS.",
-    image: halloween,
-    url: "https://starlit-scone-55779c.netlify.app",
+      "Practice guitar with Chord Canvas. Find chords, build chord loops, and set a strumming pattern for each beat.",
+    image: guitarNoteLab,
+    url: "https://guitar-note-lab.vercel.app/",
   },
   {
     id: "mac-clipboard",
